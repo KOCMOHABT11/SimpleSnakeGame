@@ -1,0 +1,11 @@
+C:\Users\Admin\Desktop\Игры\Файлы\Java\snakeGame\bin\Debug\snakeGame.exe.config
+C:\Users\Admin\Desktop\Игры\Файлы\Java\snakeGame\bin\Debug\snakeGame.exe
+C:\Users\Admin\Desktop\Игры\Файлы\Java\snakeGame\bin\Debug\snakeGame.pdb
+C:\Users\Admin\Desktop\Игры\Файлы\Java\snakeGame\obj\Debug\snakeGame.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\Игры\Файлы\Java\snakeGame\obj\Debug\snakeGame.csproj.SuggestedBindingRedirects.cache
+C:\Users\Admin\Desktop\Игры\Файлы\Java\snakeGame\obj\Debug\snakeGame.Form1.resources
+C:\Users\Admin\Desktop\Игры\Файлы\Java\snakeGame\obj\Debug\snakeGame.Properties.Resources.resources
+C:\Users\Admin\Desktop\Игры\Файлы\Java\snakeGame\obj\Debug\snakeGame.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\Игры\Файлы\Java\snakeGame\obj\Debug\snakeGame.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Игры\Файлы\Java\snakeGame\obj\Debug\snakeGame.exe
+C:\Users\Admin\Desktop\Игры\Файлы\Java\snakeGame\obj\Debug\snakeGame.pdb
