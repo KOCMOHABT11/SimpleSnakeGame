@@ -37,4 +37,4 @@ Snake game
 ### Инструкция
 1. Склонируй репозиторий:
 ```bash
-git clone https://github.com/[твой-логин]/[название-репозитория].git
+git clone https://github.com/KOCMOHABT11/SimpleSnakeGame.git
